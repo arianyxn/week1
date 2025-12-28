@@ -1,0 +1,40 @@
+name: ariami
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.9.2 <4.0.0"
+
+dependencies:
+  image_picker: ^0.8.7+7  # Для выбора изображений
+  path_provider: ^2.1.0  # Для доступа к файловой системе
+  path: ^1.8.3
+  flutter:
+    sdk: flutter
+  
+  cupertino_icons: ^1.0.8
+  # url_launcher: ^6.2.3  # Можно оставить если нужно открывать ссылки
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/fonts/
+    
+  fonts:
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/Montserrat-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Montserrat-Regular.ttf
+          weight: 400
